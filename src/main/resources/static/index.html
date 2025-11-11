@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Course Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🎓 Course Management System</h1>
+    <p style="margin: 10px 0 0 0; font-size: 1.1em; opacity: 0.9;">Manage Courses, Students & Enrollments</p>
+  </header>
+  <main>
+    <section id="courses">
+      <h2>📚 Courses</h2>
+      <form id="addCourseForm">
+        <label for="courseCode">Course Code:</label>
+        <input type="text" id="courseCode" placeholder="e.g., CS301" required>
+        <label for="courseTitle">Course Title:</label>
+        <input type="text" id="courseTitle" placeholder="e.g., Advanced Algorithms" required>
+        <label for="courseDesc">Description:</label>
+        <textarea id="courseDesc" placeholder="Brief course description" style="width:100%; padding:10px; border:2px solid #ddd; border-radius:6px; font-family:Arial; margin-bottom:10px;"></textarea>
+        <button type="submit" style="margin-top: 10px;">Add Course</button>
+      </form>
+      <h3>Available Courses</h3>
+      <ul id="courseList"></ul>
+    </section>
+
+    <section id="students">
+      <h2>👥 Students</h2>
+      <form id="addStudentForm">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" placeholder="e.g., John" required>
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" placeholder="e.g., Doe" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="e.g., john@university.edu" required>
+        <button type="submit" style="margin-top: 10px;">Add Student</button>
+      </form>
+      <h3>Enrolled Students</h3>
+      <ul id="studentList"></ul>
+    </section>
+
+    <section id="enroll">
+      <h2>✍️ Manage Enrollments</h2>
+      <form id="enrollForm">
+        <label for="studentSelect">👤 Select Student:</label>
+        <select id="studentSelect"></select>
+        <label for="courseSelect">📖 Select Course:</label>
+        <select id="courseSelect"></select>
+        <button type="submit">Enroll Student</button>
+      </form>
+      <h3>📋 Active Enrollments</h3>
+      <ul id="enrollmentList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
